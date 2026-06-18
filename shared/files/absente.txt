@@ -1,0 +1,13 @@
+102 Romana 10 02 2026 0
+101 Romana 10 02 2026 0
+104 Matematica 15 05 2026 0
+106 Matematica 15 05 2026 0
+104 Romana 16 05 2026 1
+101 Fizica 20 05 2026 1
+101 Fizica 20 05 2026 1
+105 Informatica 22 05 2026 0
+101 Matematica 15 05 2026 0
+106 Romana 16 05 2026 1
+104 Fizica 20 05 2026 1
+102 Fizica 20 05 2026 1
+105 Informatica 22 05 2026 0
